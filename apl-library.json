@@ -1,0 +1,20 @@
+{
+  "name": "chat_downloader",
+  "package": "chat-downloader",
+  "version": "1.0.0",
+  "title": "مكتبة chat_downloader — مكتبة chat_downloader للغة APL للغة APL",
+  "description": "مكتبة chat_downloader للغة APL. كلمات عربية للغة APL تلف حزمة chat_downloader.",
+  "entry": "chat_downloader_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "chat-downloader"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "chat_downloader"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-chat_downloader"
+}
